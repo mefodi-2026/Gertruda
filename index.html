@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Выйдешь за меня, Гертруда?</title>
+  <meta name="description" content="Интерактивное предложение руки и сердца для Гертруды" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="proposal-page">
+
+    <section class="screen screen-welcome active" id="welcomeScreen">
+      <div class="container">
+        <div class="welcome-card">
+          <p class="eyebrow">От Яши</p>
+          <h1>Гертруда, у меня есть для тебя одно письмо</h1>
+          <p class="welcome-text">
+            Я долго думал, как сказать тебе самое важное.
+            Поэтому решил начать с письма.
+          </p>
+          <button class="main-button" type="button" data-next="letterScreen">
+            Открыть письмо
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen screen-letter" id="letterScreen">
+      <div class="container">
+        <article class="letter-card">
+          <div class="letter-date" id="currentDate"></div>
+
+          <div class="letter-content">
+            <p>Моя дорогая Гертруда,</p>
+
+            <p>
+              Я так долго ждал этого момента и много раз представлял,
+              как именно скажу тебе самые важные слова.
+            </p>
+
+            <p>
+              Каждый раз, когда я вижу твою улыбку, мой день становится светлее. А когда вижу тебя целиком — светлее становится половина района.
+            </p>
+
+            <p>
+              Ты стала для меня человеком, рядом с которым хочется быть лучше, сильнее и выносливее. Особенно сильнее — ведь иногда мне кажется, что твои объятия по мощности сопоставимы с гидравлическим прессом.
+            </p>
+
+            <p>
+              Я ценю в тебе всё: твою доброту, искренность, заботу и твой удивительный талант занимать в моём сердце столько места, сколько в обычной квартире занимает шкаф, диван и холодильник вместе взятые.
+            </p>
+
+            <p>С тобой обычные моменты становятся особенными. С тобой хочется строить планы, мечтать, смеяться и искать рестораны с действительно надёжными стульями.</p>
+
+            <p>Когда ты входишь в комнату, её невозможно не заметить. Во-первых, потому что ты прекрасна. Во-вторых, потому что срабатывают законы физики.</p>
+
+            <p>
+              Но есть то, что я не хочу оставлять только на бумаге.
+              Самые важные слова я хочу сказать тебе дальше...
+            </p>
+          </div>
+
+          <div class="letter-footer">
+            <span>С любовью к тебе...</span>
+            <button class="secondary-button" type="button" data-next="momentScreen">
+              Продолжить
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="screen screen-moment" id="momentScreen">
+      <div class="moment-overlay"></div>
+
+      <div class="container">
+        <div class="moment-content">
+          <p class="eyebrow gold">За миг до самого важного момента...</p>
+
+          <h2>Есть слова, которые меняют жизнь</h2>
+
+          <p>
+            Гертруда, я люблю тебя больше всего на свете.
+            Ты — моя вторая половина, моя мечта и мой рай.
+          </p>
+
+          <button class="main-button light" type="button" data-next="questionScreen">
+            Я хочу сказать самое главное
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen screen-question" id="questionScreen">
+      <div class="container">
+        <div class="question-card">
+          <p class="eyebrow">Главный вопрос</p>
+
+          <h2>Выйдешь за меня, Гертруда?</h2>
+
+          <div class="answer-buttons">
+            <button class="main-button" type="button" id="yesButton">
+              Да, согласна ❤️
+            </button>
+
+            <button class="outline-button" type="button" id="thinkButton">
+              Я не согласна 
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button class="modal-close" type="button" id="modalClose" aria-label="Закрыть окно">
+        ×
+      </button>
+
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+
+      <button class="main-button modal-button" type="button" id="modalAction">
+        Закрыть
+      </button>
+    </div>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+
+<div class="ending-screen" id="endingScreen">
+  <div class="broken-heart">💔</div>
+  <h2>Конец истории</h2>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
